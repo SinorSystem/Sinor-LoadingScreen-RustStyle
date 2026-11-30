@@ -1,0 +1,2 @@
+Optional: put an mp3 here named music.mp3 (or change it in html/config.js) ,If there's no file the music button just stays hidden.
+

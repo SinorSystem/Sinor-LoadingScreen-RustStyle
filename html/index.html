@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>sinor-LoadingScreen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="bg">
+        <div class="bg-layer" id="bgA"></div>
+        <div class="bg-layer" id="bgB"></div>
+    </div>
+    <div id="tint"></div>
+    <div id="vignette"></div>
+    <div id="bottomShade"></div>
+    <div id="grain"></div>
+    <div id="strip">
+        <div id="bolt">
+            <svg viewBox="0 0 24 24"><path d="M13.5 1.5 4 13.5h6.2L8.8 22.5 20 9.8h-6.4l2.3-8.3z"/></svg>
+        </div>
+        <div id="stripText"></div>
+    </div>
+    <div id="right">
+        <button id="cancelBtn">
+            <svg viewBox="0 0 24 24"><path d="M10 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h6v-2H5V5h5V3zm6.6 4.4-1.4 1.4 2.2 2.2H9v2h8.4l-2.2 2.2 1.4 1.4L21.2 12l-4.6-4.6z" transform="matrix(-1 0 0 1 24 0)"/></svg>
+            <span>CANCEL</span>
+        </button>
+        <div id="status">
+            <div id="statusTitle">CONNECTING</div>
+            <div id="statusSub">NEGOTIATING CONNECTION</div>
+        </div>
+    </div>
+    <div id="fade"></div>
+    <audio id="audio" loop preload="auto"></audio>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

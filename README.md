@@ -7,7 +7,7 @@ A Rust-style loading screen for FiveM.
 ## Features
 - Rust look: dark corners, warm filter, dark bottom fade
 - Background image slideshow
-- ⚡ welcome message with the player's name, plus rotating messages
+- welcome message with the player's name, plus rotating messages
 - CONNECTING status that follows the real loading progress
 - CANCEL button (disconnects back to the FiveM menu)
 - Optional background music (Space = mute/unmute)
